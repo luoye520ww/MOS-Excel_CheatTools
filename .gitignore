@@ -1,0 +1,11 @@
+# 編譯與測試暫存檔
+*.exe
+*.pdb
+*.log
+*.tmp
+~$*
+_backup/
+test_out/
+bin/
+obj/
+.vs/
